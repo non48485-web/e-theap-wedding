@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: 'Kantumruy Pro', 'Plus Jakarta Sans', sans-serif;
+    }
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+.khmer-gold-gradient {
+    background: linear-gradient(135deg, #c59638 0%, #f1d483 45%, #b88628 100%);
+}
+
+.khmer-gold-text {
+    background: linear-gradient(135deg, #9d6b14 0%, #d4af37 50%, #8b5a0c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.kbach-frame {
+    position: relative;
+}
+
+.kbach-frame::before {
+    content: '';
+    position: absolute;
+    inset: 10px;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    pointer-events: none;
+    border-radius: inherit;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

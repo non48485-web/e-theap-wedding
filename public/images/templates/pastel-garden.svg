@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" fill="none">
+  <defs><linearGradient id="bg-pastel-garden" x1="0" y1="0" x2="400" y2="640" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#F6F3FB"/><stop offset="100%" stop-color="#E6DDF5"/></linearGradient></defs>
+  <rect width="400" height="640" rx="24" fill="url(#bg-pastel-garden)"/>
+  <rect x="18" y="18" width="364" height="604" rx="18" stroke="#9E8CC9" stroke-width="2"/>
+  <rect x="28" y="28" width="344" height="584" rx="14" stroke="#9E8CC9" stroke-opacity="0.4" stroke-width="1"/>
+  <circle cx="200" cy="94" r="14" fill="#9E8CC9" fill-opacity="0.28"/>
+  <text x="200" y="152" text-anchor="middle" fill="#7564A3" font-family="sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2">LAVENDER PASTEL GARDEN</text>
+  <rect x="75" y="188" width="250" height="190" rx="125" fill="#FFFFFF" stroke="#9E8CC9" stroke-width="2"/>
+  <text x="200" y="280" text-anchor="middle" fill="#413266" font-family="serif" font-size="25" font-weight="bold">V &amp; B</text>
+  <text x="200" y="316" text-anchor="middle" fill="#7564A3" font-family="sans-serif" font-size="11" letter-spacing="2">14 . 02 . 2027</text>
+  <rect x="75" y="406" width="250" height="76" rx="14" fill="#FFFFFF" stroke="#9E8CC9" stroke-opacity="0.6"/>
+  <text x="200" y="434" text-anchor="middle" fill="#7564A3" font-family="sans-serif" font-size="11">Cordially Inviting</text>
+  <text x="200" y="458" text-anchor="middle" fill="#413266" font-family="sans-serif" font-size="14" font-weight="bold">Distinguished Guest</text>
+  <rect x="105" y="516" width="190" height="44" rx="22" fill="#52437B"/>
+  <text x="200" y="543" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="bold">OPEN INVITATION</text>
+</svg>

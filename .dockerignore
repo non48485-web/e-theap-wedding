@@ -1,0 +1,12 @@
+node_modules
+vendor
+.git
+.env
+.env.*
+!.env.example
+public/hot
+public/storage
+public/build
+storage/logs/*.log
+database/*.sqlite
+tests

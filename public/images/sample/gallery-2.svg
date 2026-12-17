@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" fill="none">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="600" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF6F1"/>
+      <stop offset="100%" stop-color="#BFD9C9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" rx="24" fill="url(#g2)"/>
+  <rect x="24" y="24" width="552" height="702" rx="18" stroke="#1E6B4F" stroke-width="2" stroke-opacity="0.4"/>
+  <path d="M160 470 Q300 180 440 470 Z" fill="#1E6B4F" fill-opacity="0.16"/>
+  <circle cx="300" cy="285" r="76" stroke="#C59638" stroke-width="4"/>
+  <circle cx="300" cy="285" r="52" fill="#14533C" fill-opacity="0.85"/>
+  <text x="300" y="294" text-anchor="middle" fill="#FBE6A2" font-family="serif" font-size="28">V ♥ B</text>
+  <text x="300" y="540" text-anchor="middle" fill="#14533C" font-family="serif" font-size="28" font-weight="bold">Angkor Courtyard</text>
+  <text x="300" y="582" text-anchor="middle" fill="#2E6B53" font-family="sans-serif" font-size="18">Pre-Wedding Portrait II</text>
+</svg>

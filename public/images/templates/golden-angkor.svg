@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141218"/>
+      <stop offset="50%" stop-color="#1E1924"/>
+      <stop offset="100%" stop-color="#0E0C10"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="400" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBE6A2"/>
+      <stop offset="50%" stop-color="#D7A93E"/>
+      <stop offset="100%" stop-color="#8C6216"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="640" rx="24" fill="url(#bg)"/>
+  <rect x="18" y="18" width="364" height="604" rx="18" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M130 140 L155 110 L170 130 L200 84 L230 130 L245 110 L270 140 Z" fill="url(#gold)" fill-opacity="0.9"/>
+  <text x="200" y="180" text-anchor="middle" fill="#EBD083" font-family="serif" font-size="13" letter-spacing="3">GOLDEN ANGKOR HERITAGE</text>
+  <circle cx="200" cy="292" r="78" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="200" cy="292" r="70" stroke="url(#gold)" stroke-opacity="0.4" stroke-dasharray="4 4"/>
+  <text x="200" y="286" text-anchor="middle" fill="#FBE6A2" font-family="serif" font-size="24" font-weight="bold">VISAL &amp; BOPHA</text>
+  <text x="200" y="314" text-anchor="middle" fill="#C9A85B" font-family="sans-serif" font-size="11" letter-spacing="2">FEBRUARY 14, 2027</text>
+  <rect x="75" y="404" width="250" height="72" rx="12" fill="#221C29" stroke="url(#gold)" stroke-opacity="0.5"/>
+  <text x="200" y="432" text-anchor="middle" fill="#C9A85B" font-family="sans-serif" font-size="11">Honored Guest</text>
+  <text x="200" y="456" text-anchor="middle" fill="#FFF7DE" font-family="sans-serif" font-size="15" font-weight="bold">Distinguished Guest</text>
+  <rect x="110" y="514" width="180" height="44" rx="22" fill="url(#gold)"/>
+  <text x="200" y="541" text-anchor="middle" fill="#141218" font-family="sans-serif" font-size="13" font-weight="bold">OPEN INVITATION</text>
+</svg>
