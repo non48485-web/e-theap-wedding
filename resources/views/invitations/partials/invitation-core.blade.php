@@ -43,7 +43,8 @@
             initialPhone: @js($matchedGuest?->phone ?? ''),
             initialWishes: @js($wishesPayload),
             isPreview: @js($isTemplatePreview),
-            hasMusic: @js((bool) $musicSrc)
+            hasMusic: @js((bool) $musicSrc),
+            customGuest: @js($guestName)
         })"
          x-init="init()"
          :class="!isOpened ? 'h-screen overflow-hidden' : 'min-h-screen'"
@@ -154,7 +155,7 @@
                 <p class="text-xs {{ $theme['cover_accent'] }}"
                    x-text="lang === 'km' ? 'សូមគោរពអញ្ជើញ' : 'Cordially Invited'"></p>
                 <p class="mt-2 text-lg font-bold tracking-wide leading-snug break-words"
-                   x-text="lang === 'km' ? @js($displayGuestKm) : @js($displayGuestEn)">
+                   x-text="guestDisplay(lang)">
                     {{ $guestName !== '' ? $guestName : $displayGuestKm }}
                 </p>
             </div>
@@ -496,25 +497,40 @@
 
 <script>
     function invitationApp(config) {
+        const edge = typeof window !== 'undefined' ? (window.__ETHEAP_EDGE__ || null) : null;
+        const resolvedGuest = edge && typeof edge.guestName === 'string'
+            ? edge.guestName
+            : (config.customGuest || '');
+        const resolvedName = edge && typeof edge.guestName === 'string'
+            ? edge.guestName
+            : (config.initialName || '');
         return {
             lang: config.initialLang || 'km',
+            customGuest: resolvedGuest,
             isOpening: false,
             isOpened: false,
             isPlaying: false,
             lightboxUrl: null,
             countdown: { days: '00', hours: '00', mins: '00', secs: '00' },
             timerId: null,
-            wishes: config.initialWishes || [],
+            wishes: (edge && Array.isArray(edge.wishes)) ? edge.wishes : (config.initialWishes || []),
             submitting: false,
             rsvpSuccess: '',
             rsvpError: '',
             form: {
                 guest_id: config.initialGuestId || null,
-                name: config.initialName || '',
+                name: resolvedName,
                 phone: config.initialPhone || '',
                 rsvp_status: 'attending',
                 pax: 1,
                 wish_message: '',
+            },
+
+            guestDisplay(locale) {
+                if (this.customGuest && this.customGuest.trim() !== '') {
+                    return this.customGuest;
+                }
+                return locale === 'km' ? 'ភ្ញៀវកិត្តិយស' : 'Distinguished Guest';
             },
 
             init() {

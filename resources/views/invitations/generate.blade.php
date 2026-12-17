@@ -17,11 +17,14 @@
         },
         get rootLink() {
             const seg = this.formatSegment(this.guestName);
-            return seg ? @js($baseRoot) + '/' + encodeURIComponent(seg) : @js($baseEvent);
+            const origin = typeof window !== 'undefined' ? window.location.origin : @js($baseRoot);
+            return seg ? origin + '/' + encodeURIComponent(seg) : origin + '/' + @js($event->slug);
         },
         get eventLink() {
             const seg = this.formatSegment(this.guestName);
-            return seg ? @js($baseEvent) + '/' + encodeURIComponent(seg) : @js($baseEvent);
+            const origin = typeof window !== 'undefined' ? window.location.origin : @js($baseRoot);
+            const base = origin + '/' + @js($event->slug);
+            return seg ? base + '/' + encodeURIComponent(seg) : base;
         },
         copy(key, text) {
             navigator.clipboard.writeText(text);
