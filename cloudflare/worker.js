@@ -133,6 +133,8 @@ async function renderInvitationPage(env, guestName, requestUrl) {
   const safeOgText = escapeHtml(guestName || "");
 
   html = html
+    .replaceAll("'ETHEAP_SSR_GUEST_PLACEHOLDER'", "''")
+    .replaceAll("&#039;ETHEAP_SSR_GUEST_PLACEHOLDER&#039;", "&#039;&#039;")
     .replaceAll("ETHEAP_SSR_GUEST_PLACEHOLDER", safeGuestText)
     .replaceAll("ETHEAP_OG_GUEST_PLACEHOLDER", safeOgText);
 
